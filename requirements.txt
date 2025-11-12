@@ -1,0 +1,14 @@
+
+python-telegram-bot==20.8
+diffusers==0.30.0
+transformers
+accelerate
+safetensors
+torch
+torchvision
+moviepy
+gTTS
+Pillow
+imageio[ffmpeg]
+huggingface-hub
+nest_asyncio
